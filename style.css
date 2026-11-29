@@ -306,6 +306,9 @@ body.subpage header { position: static; }
   padding: 0;
   list-style: none;
 }
+.researcher-grid + .researcher-grid {
+  margin-top: 1.5rem;
+}
 .researcher-profile {
   max-width: 13rem;
   text-align: center;
@@ -324,6 +327,11 @@ body.subpage header { position: static; }
   color: #164e5b;
   font-weight: 600;
   text-decoration: underline;
+}
+.researcher-affiliation {
+  display: block;
+  margin-top: .25rem;
+  font-size: .875rem;
 }
 .researcher-bio {
   display: flow-root;
